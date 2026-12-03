@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,70:003366,100:00ccff&height=190&section=header&text=Dimitris%20Karydas%20%E2%80%94%20AI%20Educator%20%26%20Quant%20Dev&fontSize=34&animation=fadeIn&fontAlignY=38&desc=Architecting%20Agentic%20AI%20Loops%2C%20Production%20MLOps%20%26%20Algorithmic%20Trading%20Systems&descAlignY=62&descSize=15" width="100%" alt="Dimitris Karydas Header Banner">
+  <img src="header_banner.svg" width="100%" alt="Dimitris Karydas — AI Educator &amp; Quant Dev">
 </p>
 
 <p align="center">
