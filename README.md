@@ -3,7 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="darkais_anagram.png" alt="KARIDAS to DarkAIs Anagram" width="62%">
+  <a href="https://karidasd.github.io/ai-in-practice-book/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=AI+Educator+%26+Author+of+%22AI+in+Practice%22+(EN+%26+EL);LLM+Agent+Architect+%E2%80%A2+RAG+%E2%80%A2+MCP+%E2%80%A2+Production+MLOps;Quantitative+Developer+%26+AI+Security+Builder;Analyzing+Elements+in+the+Lab+%E2%80%A2+Unleashing+Insights+from+Data" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="darkais_anagram.png" alt="KARIDAS to DarkAIs Anagram" width="58%">
 </p>
 
 <p align="center">
@@ -13,6 +19,7 @@
   <a href="https://www.linkedin.com/in/dimitris-karydas-04638362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://calendly.com/karidasdimitris23"><img src="https://img.shields.io/badge/Calendly-Book%20a%20Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Calendly"></a>
   <a href="mailto:karidasdimitris23@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=karidasd&label=Profile%20Views&color=0f766e&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 ---
@@ -104,7 +111,29 @@
 
 ---
 
-### 🐍 Contributions in Snake Style
+### 📊 Live GitHub Analytics & Activity
+
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=karidasd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5EEAD4&icon_color=14B8A6&text_color=E2E8F0" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karidasd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5EEAD4&text_color=E2E8F0" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=karidasd&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=FBBF24&currStreakLabel=5EEAD4" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=karidasd&bg_color=0D1117&color=5EEAD4&line=14B8A6&point=FBBF24&area=true&area_color=0F766E&hide_border=true" alt="Contribution Activity Graph" />
+</p>
+
+---
+
+### 🧊 3D Isometric Contribution Graph & 🐍 Snake Style
+
+<p align="center">
+  <img width="100%" src="profile-3d-contrib/profile-night-green.svg" alt="3D Isometric Contribution Graph" />
+</p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/karidasd/karidasd/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
 </p>
