@@ -3,10 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="darkais_anagram.png" alt="KARIDAS to DarkAIs Anagram" width="65%">
+  <img src="darkais_anagram.png" alt="KARIDAS to DarkAIs Anagram" width="62%">
 </p>
 
 <p align="center">
+  <a href="https://karidasd.github.io/ai-in-practice-book/"><img src="https://img.shields.io/badge/%F0%9F%93%98%20NEW%20BOOK-AI%20in%20Practice%20(EN%20%26%20EL)-14B8A6?style=for-the-badge" alt="AI in Practice Book"></a>
   <a href="https://karidasd.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-karidasd.github.io-00F0FF?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://karidasd.github.io/periodic-table-of-ml/"><img src="https://img.shields.io/badge/%F0%9F%A7%AA%20ML%20Periodic%20Table-Live%20App-10B981?style=for-the-badge" alt="Periodic Table of ML"></a>
   <a href="https://www.linkedin.com/in/dimitris-karydas-04638362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -17,10 +18,32 @@
 ---
 
 ### 👨‍🏫 About Me
-* **Name:** Dimitris Karydas (**DarkAIs**)
-* **Role:** AI Educator, LLM Agent Architect & Quantitative Developer
-* **Focus:** Production MLOps, Agentic AI Workflows, Explainable AI (XAI), Quantitative Finance & Neural Networks
-* **Open to:** 🤝 University & Research Collaborations, Quant Partnerships & AI Engineering Consulting
+* **Name:** Dimitris Karydas (**DarkAIs**) — *Athens, Greece*
+* **Role:** AI Educator, Author, LLM Agent Architect & Quantitative Developer
+* **Focus:** Production MLOps, Agentic AI & MCP Workflows, RAG, Explainable AI (XAI), AI Security, Quantitative Finance & Scientific Software
+* **Open to:** 🤝 University & Research Collaborations, Quant Partnerships, Technical Writing & AI Engineering Consulting
+
+---
+
+### 📘 Featured Release — *Artificial Intelligence (AI) in Practice* (2026 Bilingual Book)
+
+<p align="center">
+  <a href="https://karidasd.github.io/ai-in-practice-book/">
+    <img src="https://raw.githubusercontent.com/karidasd/ai-in-practice-book/main/docs/social-preview.png" width="88%" alt="Artificial Intelligence (AI) in Practice — Dimitris Karydas"/>
+  </a>
+</p>
+
+<p align="center">
+  <strong>16 Chapters • 4 Appendices • 6 Vector Diagrams • 80-Term Glossary • 40 Practice Questions • 5 Google Colab Notebooks</strong><br/>
+  <em>From Fundamentals, Data &amp; Python to LLMs, Context Engineering, RAG, AI Agents (MCP) &amp; the EU AI Act (2024/1689).</em>
+</p>
+
+<p align="center">
+  <a href="https://karidasd.github.io/ai-in-practice-book/"><img src="https://img.shields.io/badge/🌐%20Book%20Website%20%26%20Quiz-Open%20Live-0F766E?style=for-the-badge" alt="Book Website"></a>
+  <a href="https://github.com/karidasd/ai-in-practice-book/raw/main/books/Artificial_Intelligence_in_Practice_Dimitris_Karydas.pdf"><img src="https://img.shields.io/badge/⬇%20English%20PDF-198%20Pages-1E3A5F?style=for-the-badge" alt="English PDF"></a>
+  <a href="https://github.com/karidasd/ai-in-practice-book/raw/main/books/Texniti_Noimosyni_AI_stin_Praxi_Dimitris_Karydas.pdf"><img src="https://img.shields.io/badge/⬇%20Greek%20PDF-185%20Pages-F59E0B?style=for-the-badge" alt="Greek PDF"></a>
+  <a href="https://github.com/karidasd/ai-in-practice-book"><img src="https://img.shields.io/badge/💻%20Colab%20Notebooks-GitHub%20Repo-181717?style=for-the-badge&logo=github" alt="GitHub Repo"></a>
+</p>
 
 ---
 
@@ -30,12 +53,14 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
+  <img src="https://img.shields.io/badge/LLMs%20%26%20RAG-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="LLMs & RAG"/>
+  <img src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-0F766E?style=flat-square" alt="AI Agents & MCP"/>
   <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/Gemini%20%26%20LLMs-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
   <img src="https://img.shields.io/badge/SHAP%20XAI-FF69B4?style=flat-square" alt="SHAP"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
   <img src="https://img.shields.io/badge/Pine%20Script-2962FF?style=flat-square&logo=tradingview&logoColor=white" alt="TradingView"/>
   <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white" alt="Solana"/>
@@ -43,10 +68,11 @@
 
 ---
 
-### 🎓 Production ML, MLOps & Educational Platforms
+### 🎓 Books, Production ML, MLOps & Educational Platforms
 
 | Project | Description | Tech Stack | Live / Repo |
 |:---|:---|:---|:---|
+| 📘 **[ai-in-practice-book](https://github.com/karidasd/ai-in-practice-book)** | Complete Bilingual AI Handbook (`EN & ΕΛ`, 198/185p): ML, Python, LLMs, Context Engineering, RAG, AI Agents, EU AI Act + 5 Google Colab Notebooks & Interactive Quiz. | `Python` `LLMs` `RAG` `Colab` | [🌐 Live Site](https://karidasd.github.io/ai-in-practice-book/) |
 | 🧪 **[periodic-table-of-ml](https://github.com/karidasd/periodic-table-of-ml)** | Interactive Periodic Table of 59 ML/MLOps tools with Career Roadmaps, Skill Tracker, Project Scaffolder & Side-by-Side Comparison (`EN / ΕΛ`). | `JS ESM` `Tailwind` `CI` | [🌐 Live App](https://karidasd.github.io/periodic-table-of-ml/) |
 | 🏗️ **[applied-ds-ml-curriculum](https://github.com/karidasd/applied-ds-ml-curriculum)** | Production-grade Churn & LTV MLOps reference course: DuckDB SQL, anti-leakage pipelines, TreeSHAP XAI, Data Drift, Docker & FastAPI. | `DuckDB` `SHAP` `FastAPI` `Docker` | [💻 Repository](https://github.com/karidasd/applied-ds-ml-curriculum) |
 | 🧠 **[ai-academy](https://github.com/karidasd/ai-academy)** | Institutional AI & Agents Academy with 12 modules, Neural loss sandbox, Prompt-to-Loop builder & diploma. | `Transformers` `PyTorch` `Agents` | [🌐 Live Academy](https://karidasd.github.io/ai-academy/) |
@@ -55,10 +81,23 @@
 
 ---
 
+### 🛡️ AI Security, Market Intelligence & Scientific Software
+
+| Project | Description | Tech Stack | Live / Repo |
+|:---|:---|:---|:---|
+| 🛡️ **[artex-security-lab](https://github.com/karidasd/artex-security-lab)** | AI-driven Purple Team & AppSec Security Lab: MITRE ATT&CK Intrusion Simulator, Multi-Agent Arena, OWASP LLM Guardrails & Automated GitHub Actions Audits. | `Python` `OWASP LLM` `Agents` | [💻 Repository](https://github.com/karidasd/artex-security-lab) |
+| 📈 **[greek-stocks-ai](https://github.com/karidasd/greek-stocks-ai)** | Institutional-grade serverless AI Dashboard for the Athens Stock Exchange (ATHEX): Technical Analysis, NLP News Sentiment & Fear/Greed Index. | `Python` `NLP` `GitHub Actions` | [💻 Repository](https://github.com/karidasd/greek-stocks-ai) |
+| 🎯 **[greek-ai-jobs-radar](https://github.com/karidasd/greek-ai-jobs-radar)** | Daily serverless Greek Tech Jobs Radar tracking live roles, real net/gross salaries & EU Pay Transparency Directive (2023/970) compliance. | `JavaScript` `NLP` `Serverless` | [💻 Repository](https://github.com/karidasd/greek-ai-jobs-radar) |
+| 🥋 **[erp-kpi-hub](https://github.com/karidasd/erp-kpi-hub)** | Commercial Intelligence & Sales Analytics platform with 29 B2B/B2C KPIs, Star Schema, Landed Cost (`myDATA`) & interactive ERP simulators. | `TypeScript` `BI` `Analytics` | [💻 Repository](https://github.com/karidasd/erp-kpi-hub) |
+| ⚗️ **[MarkChem](https://github.com/karidasd/MarkChem)** | Open-source offline-capable Chemistry Markdown Editor with chemical equations, molecular drawing & built-in AI Assistant. | `TypeScript` `React` `Tauri` `AI` | [💻 Repository](https://github.com/karidasd/MarkChem) |
+
+---
+
 ### ⚡ Quant Finance, Web3 & Creative Cyber Labs
 
 | Project | Description | Tech Stack | Live / Repo |
 |:---|:---|:---|:---|
+| 🥇 **[gold-bloomberg-terminal](https://github.com/karidasd/gold-bloomberg-terminal)** | Open-source Bloomberg-style trading terminal for Gold (`XAUUSD`): live charts, Volume Profile (POC), DXY/US10Y macro correlations, CFTC COT & Auto Risk Guardian. | `Python` `Quant` `Live Data` | [💻 Repository](https://github.com/karidasd/gold-bloomberg-terminal) |
 | 🔮 **[quant-tarot](https://github.com/karidasd/quant-tarot)** | 3D Holographic Crypto Tarot Altar with 22 Major Arcana cards & quantitative AI market prophecies. | `Three.js CSS3D` `Web Audio` `AI` | [🔮 Consult Oracle](https://karidasd.github.io/quant-tarot/) |
 | 📻 **[darkais-web-radio](https://github.com/karidasd/darkais-web-radio)** | 24/7 Cyber Rave Web Radio with Canvas laser visualizers, global underground techno streams & live synth. | `Web Audio API` `Canvas` `Streams` | [📻 Tune In Live](https://karidasd.github.io/darkais-web-radio/) |
 | ⚡ **[solana-sniper-bot](https://github.com/karidasd/solana-sniper-bot)** | Ultra-fast Raydium memecoin sniper using Jito MEV bundles and honeypot safety checks. | `Solana RPC` `Jito MEV` `Python` | [💻 Repository](https://github.com/karidasd/solana-sniper-bot) |
@@ -73,7 +112,7 @@
 ---
 
 <div align="center">
-  <h3>⭐ Support Open-Source Education & Research</h3>
-  <p>If you find any of my academies, interactive ML tools, or research repositories helpful, consider leaving a <strong>Star (⭐)</strong> on GitHub!</p>
-  <a href="https://github.com/karidasd?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%20Repositories-%E2%AD%90%20GitHub-00F0FF?style=for-the-badge" alt="All Repositories" /></a>
+  <h3>⭐ Support Open-Source Education &amp; Research</h3>
+  <p>If you find my books, academies, interactive ML tools, or research repositories helpful, consider leaving a <strong>Star (⭐)</strong> on GitHub!</p>
+  <a href="https://github.com/karidasd?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%2076%2B%20Repositories-%E2%AD%90%20GitHub-00F0FF?style=for-the-badge" alt="All Repositories" /></a>
 </div>
