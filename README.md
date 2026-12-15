@@ -130,4 +130,5 @@
   <h3>⭐ Support Open-Source Education &amp; Research</h3>
   <p>If you find my books, academies, interactive ML tools, or research repositories helpful, consider leaving a <strong>Star (⭐)</strong> on GitHub!</p>
   <a href="https://github.com/karidasd?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%2076%2B%20Repositories-%E2%AD%90%20GitHub-00F0FF?style=for-the-badge" alt="All Repositories" /></a>
+  <a href="https://github.com/karidasd?tab=stars"><img src="https://img.shields.io/badge/Curated%20AI%20%26%20Data%20Stack-My%20Stars%20%E2%AD%90-14B8A6?style=for-the-badge" alt="Curated Stars" /></a>
 </div>
