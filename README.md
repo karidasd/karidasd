@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://karidasd.github.io/ai-in-practice-book/"><img src="https://img.shields.io/badge/%F0%9F%93%98%20NEW%20BOOK-AI%20in%20Practice%20(EN%20%26%20EL)-14B8A6?style=for-the-badge" alt="AI in Practice Book"></a>
+  <a href="https://karidasd.github.io/ai-in-practice-book/"><img src="https://img.shields.io/badge/%F0%9F%93%98%20BOOK%201-AI%20in%20Practice%20(EN%20%26%20EL)-14B8A6?style=for-the-badge" alt="AI in Practice Book"></a>
+  <a href="https://karidasd.github.io/data-analytics-in-practice-book/"><img src="https://img.shields.io/badge/%F0%9F%93%97%20BOOK%202-Data%20Analytics%20in%20Practice%20(EN%20%26%20EL)-0284C7?style=for-the-badge" alt="Data Analytics in Practice Book"></a>
   <a href="https://karidasd.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-karidasd.github.io-00F0FF?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://karidasd.github.io/periodic-table-of-ml/"><img src="https://img.shields.io/badge/%F0%9F%A7%AA%20ML%20Periodic%20Table-Live%20App-10B981?style=for-the-badge" alt="Periodic Table of ML"></a>
   <a href="https://www.linkedin.com/in/dimitris-karydas-04638362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -32,25 +33,13 @@
 
 ---
 
-### 📘 Featured Release — *Artificial Intelligence (AI) in Practice* (2026 Bilingual Book)
+### 📚 Featured Releases — 2026 Bilingual Book Series (EN & EL)
 
-<p align="center">
-  <a href="https://karidasd.github.io/ai-in-practice-book/">
-    <img src="https://raw.githubusercontent.com/karidasd/ai-in-practice-book/main/docs/social-preview.png" width="88%" alt="Artificial Intelligence (AI) in Practice — Dimitris Karydas"/>
-  </a>
-</p>
-
-<p align="center">
-  <strong>16 Chapters • 4 Appendices • 6 Vector Diagrams • 80-Term Glossary • 40 Practice Questions • 5 Google Colab Notebooks</strong><br/>
-  <em>From Fundamentals, Data &amp; Python to LLMs, Context Engineering, RAG, AI Agents (MCP) &amp; the EU AI Act (2024/1689).</em>
-</p>
-
-<p align="center">
-  <a href="https://karidasd.github.io/ai-in-practice-book/"><img src="https://img.shields.io/badge/🌐%20Book%20Website%20%26%20Quiz-Open%20Live-0F766E?style=for-the-badge" alt="Book Website"></a>
-  <a href="https://github.com/karidasd/ai-in-practice-book/raw/main/books/Artificial_Intelligence_in_Practice_Dimitris_Karydas.pdf"><img src="https://img.shields.io/badge/⬇%20English%20PDF-198%20Pages-1E3A5F?style=for-the-badge" alt="English PDF"></a>
-  <a href="https://github.com/karidasd/ai-in-practice-book/raw/main/books/Texniti_Noimosyni_AI_stin_Praxi_Dimitris_Karydas.pdf"><img src="https://img.shields.io/badge/⬇%20Greek%20PDF-185%20Pages-F59E0B?style=for-the-badge" alt="Greek PDF"></a>
-  <a href="https://github.com/karidasd/ai-in-practice-book"><img src="https://img.shields.io/badge/💻%20Colab%20Notebooks-GitHub%20Repo-181717?style=for-the-badge&logo=github" alt="GitHub Repo"></a>
-</p>
+| 📘 *Artificial Intelligence (AI) in Practice* | 📗 *Data Analytics in Practice* |
+|:---:|:---:|
+| <a href="https://karidasd.github.io/ai-in-practice-book/"><img src="https://raw.githubusercontent.com/karidasd/ai-in-practice-book/main/docs/social-preview.png" width="100%" alt="AI in Practice Book"/></a> | <a href="https://karidasd.github.io/data-analytics-in-practice-book/"><img src="https://raw.githubusercontent.com/karidasd/data-analytics-in-practice-book/main/docs/social-preview.png" width="100%" alt="Data Analytics in Practice Book"/></a> |
+| **16 Chapters • 4 Appendices • 198 / 185p • 5 Colab Notebooks**<br/>*ML, Deep Learning, Python, LLMs, Context Engineering, RAG, AI Agents (MCP) & EU AI Act.* | **16 Chapters • 4 Appendices • 180 / 198p • 6 Colab Notebooks**<br/>*SQL, DuckDB, Statistics, A/B Testing, Python, ARIMA, Power BI (DAX), ROI & AI Analytics.* |
+| [🌐 Live Site & Quiz](https://karidasd.github.io/ai-in-practice-book/) • [⬇ EN PDF](https://github.com/karidasd/ai-in-practice-book/raw/main/books/Artificial_Intelligence_in_Practice_Dimitris_Karydas.pdf) • [⬇ ΕΛ PDF](https://github.com/karidasd/ai-in-practice-book/raw/main/books/Texniti_Noimosyni_AI_stin_Praxi_Dimitris_Karydas.pdf) | [🌐 Live Site & Quiz](https://karidasd.github.io/data-analytics-in-practice-book/) • [⬇ EN PDF](https://github.com/karidasd/data-analytics-in-practice-book/raw/main/books/Data_Analytics_in_Practice_Dimitris_Karydas.pdf) • [⬇ ΕΛ PDF](https://github.com/karidasd/data-analytics-in-practice-book/raw/main/books/Analysi_Dedomenon_Data_Analytics_stin_Praxi_Dimitris_Karydas.pdf) |
 
 ---
 
@@ -80,6 +69,7 @@
 | Project | Description | Tech Stack | Live / Repo |
 |:---|:---|:---|:---|
 | 📘 **[ai-in-practice-book](https://github.com/karidasd/ai-in-practice-book)** | Complete Bilingual AI Handbook (`EN & ΕΛ`, 198/185p): ML, Python, LLMs, Context Engineering, RAG, AI Agents, EU AI Act + 5 Google Colab Notebooks & Interactive Quiz. | `Python` `LLMs` `RAG` `Colab` | [🌐 Live Site](https://karidasd.github.io/ai-in-practice-book/) |
+| 📗 **[data-analytics-in-practice-book](https://github.com/karidasd/data-analytics-in-practice-book)** | Complete Bilingual Data Analytics Handbook (`EN & ΕΛ`, 180/198p): SQL, DuckDB, Statistics, A/B Testing, Python, ARIMA, Power BI (DAX), ROI & AI Analytics + 6 Colab Notebooks. | `SQL` `DuckDB` `Python` `Power BI` | [🌐 Live Site](https://karidasd.github.io/data-analytics-in-practice-book/) |
 | 🧪 **[periodic-table-of-ml](https://github.com/karidasd/periodic-table-of-ml)** | Interactive Periodic Table of 59 ML/MLOps tools with Career Roadmaps, Skill Tracker, Project Scaffolder & Side-by-Side Comparison (`EN / ΕΛ`). | `JS ESM` `Tailwind` `CI` | [🌐 Live App](https://karidasd.github.io/periodic-table-of-ml/) |
 | 🏗️ **[applied-ds-ml-curriculum](https://github.com/karidasd/applied-ds-ml-curriculum)** | Production-grade Churn & LTV MLOps reference course: DuckDB SQL, anti-leakage pipelines, TreeSHAP XAI, Data Drift, Docker & FastAPI. | `DuckDB` `SHAP` `FastAPI` `Docker` | [💻 Repository](https://github.com/karidasd/applied-ds-ml-curriculum) |
 | 🧠 **[ai-academy](https://github.com/karidasd/ai-academy)** | Institutional AI & Agents Academy with 12 modules, Neural loss sandbox, Prompt-to-Loop builder & diploma. | `Transformers` `PyTorch` `Agents` | [🌐 Live Academy](https://karidasd.github.io/ai-academy/) |
