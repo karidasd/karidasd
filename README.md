@@ -112,10 +112,6 @@
   <img src="https://streak-stats.demolab.com?user=karidasd&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=FBBF24&currStreakLabel=5EEAD4" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=karidasd&bg_color=0D1117&color=5EEAD4&line=14B8A6&point=FBBF24&area=true&area_color=0F766E&hide_border=true" alt="Contribution Activity Graph" />
-</p>
-
 ---
 
 ### 🧊 3D Isometric Contribution Graph & 🐍 Snake Style
