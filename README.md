@@ -18,6 +18,8 @@
   <a href="https://karidasd.github.io/algo-trading-in-practice-book/"><img src="https://img.shields.io/badge/%F0%9F%93%99%20BOOK%203-Algo%20Trading%20in%20Practice%20(EN%20%26%20EL)-059669?style=for-the-badge" alt="Algo Trading in Practice Book"></a>
   <a href="https://karidasd.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-karidasd.github.io-00F0FF?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://karidasd.github.io/periodic-table-of-ml/"><img src="https://img.shields.io/badge/%F0%9F%A7%AA%20ML%20Periodic%20Table-Live%20App-10B981?style=for-the-badge" alt="Periodic Table of ML"></a>
+  <a href="https://gold-bloomberg-terminal.onrender.com/"><img src="https://img.shields.io/badge/%E2%9A%A1%20GOLD%20TERMINAL-Live%20App-FF9F1C?style=for-the-badge" alt="Gold Bloomberg Terminal"></a>
+  <a href="https://github.com/karidasd?tab=projects"><img src="https://img.shields.io/badge/%F0%9F%97%BA%EF%B8%8F%20Roadmaps-GitHub%20Projects-8B5CF6?style=for-the-badge" alt="GitHub Projects"></a>
   <a href="https://www.linkedin.com/in/dimitris-karydas-04638362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://calendly.com/karidasdimitris23"><img src="https://img.shields.io/badge/Calendly-Book%20a%20Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Calendly"></a>
   <a href="mailto:karidasdimitris23@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -92,11 +94,14 @@
 
 ---
 
-### ⚡ Quant Finance, Web3 & Creative Cyber Labs
+### ⚡ Quant Finance, Live Terminals & Applied AI Labs
 
 | Project | Description | Tech Stack | Live / Repo |
 |:---|:---|:---|:---|
-| 🥇 **[gold-bloomberg-terminal](https://github.com/karidasd/gold-bloomberg-terminal)** | Open-source Bloomberg-style trading terminal for Gold (`XAUUSD`): live charts, Volume Profile (POC), DXY/US10Y macro correlations, CFTC COT & Auto Risk Guardian. | `Python` `Quant` `Live Data` | [💻 Repository](https://github.com/karidasd/gold-bloomberg-terminal) |
+| 🥇 **[gold-bloomberg-terminal](https://github.com/karidasd/gold-bloomberg-terminal)** | Open-source Bloomberg-style trading terminal for Gold (`XAUUSD`): live charts, Volume Profile (POC), FVG/Sweeps, DXY/US10Y macro correlations, CFTC COT, Auto Risk Guardian & plug-in bot fleet. | `FastAPI` `WebSockets` `Quant` `Docker` | [🚀 Live Terminal](https://gold-bloomberg-terminal.onrender.com/) • [💻 Repo](https://github.com/karidasd/gold-bloomberg-terminal) |
+| 🏛️ **[forex-institutional-scalper](https://github.com/karidasd/forex-institutional-scalper)** | Institutional-grade quantitative Forex intelligence engine & sub-second Live Scalper with Smart Money liquidity logic & real-time telemetry. | `Python` `Quant` `Live Scalping` | [💻 Repository](https://github.com/karidasd/forex-institutional-scalper) |
+| 🧠 **[DarkAIs-Sense](https://github.com/karidasd/DarkAIs-Sense)** | Open-source multi-agent AI market intelligence & SenseGPT copilot across US (`S&P 500`) and Greek (`ATHEX`) equities. | `Python` `Multi-Agent AI` `LLM` | [💻 Repository](https://github.com/karidasd/DarkAIs-Sense) |
+| ⚽ **[football-predictions](https://github.com/karidasd/football-predictions)** | Fully automated, AI-powered Football Prediction Dashboard using Machine Learning to identify Value Bets daily. | `ML` `JavaScript` `Automation` | [💻 Repository](https://github.com/karidasd/football-predictions) |
 | 🔮 **[quant-tarot](https://github.com/karidasd/quant-tarot)** | 3D Holographic Crypto Tarot Altar with 22 Major Arcana cards & quantitative AI market prophecies. | `Three.js CSS3D` `Web Audio` `AI` | [🔮 Consult Oracle](https://karidasd.github.io/quant-tarot/) |
 | 📻 **[darkais-web-radio](https://github.com/karidasd/darkais-web-radio)** | 24/7 Cyber Rave Web Radio with Canvas laser visualizers, global underground techno streams & live synth. | `Web Audio API` `Canvas` `Streams` | [📻 Tune In Live](https://karidasd.github.io/darkais-web-radio/) |
 | ⚡ **[solana-sniper-bot](https://github.com/karidasd/solana-sniper-bot)** | Ultra-fast Raydium memecoin sniper using Jito MEV bundles and honeypot safety checks. | `Solana RPC` `Jito MEV` `Python` | [💻 Repository](https://github.com/karidasd/solana-sniper-bot) |
@@ -131,6 +136,7 @@
 <div align="center">
   <h3>⭐ Support Open-Source Education &amp; Research</h3>
   <p>If you find my books, academies, interactive ML tools, or research repositories helpful, consider leaving a <strong>Star (⭐)</strong> on GitHub!</p>
-  <a href="https://github.com/karidasd?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%2076%2B%20Repositories-%E2%AD%90%20GitHub-00F0FF?style=for-the-badge" alt="All Repositories" /></a>
+  <a href="https://github.com/karidasd?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%2080%2B%20Repositories-%E2%AD%90%20GitHub-00F0FF?style=for-the-badge" alt="All Repositories" /></a>
+  <a href="https://github.com/karidasd?tab=projects"><img src="https://img.shields.io/badge/Public%20Roadmaps-%F0%9F%97%BA%EF%B8%8F%20Projects-8B5CF6?style=for-the-badge" alt="Public Projects" /></a>
   <a href="https://github.com/karidasd?tab=stars"><img src="https://img.shields.io/badge/Curated%20AI%20%26%20Data%20Stack-My%20Stars%20%E2%AD%90-14B8A6?style=for-the-badge" alt="Curated Stars" /></a>
 </div>
