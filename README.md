@@ -13,20 +13,12 @@
 </p>
 
 <p align="center">
-  <a href="https://karidasd.github.io/ai-in-practice-book/"><img src="https://img.shields.io/badge/%F0%9F%93%98%20BOOK%201-AI%20in%20Practice%20(EN%20%26%20EL)-14B8A6?style=for-the-badge" alt="AI in Practice Book"></a>
-  <a href="https://karidasd.github.io/data-analytics-in-practice-book/"><img src="https://img.shields.io/badge/%F0%9F%93%97%20BOOK%202-Data%20Analytics%20in%20Practice%20(EN%20%26%20EL)-0284C7?style=for-the-badge" alt="Data Analytics in Practice Book"></a>
-  <a href="https://karidasd.github.io/algo-trading-in-practice-book/"><img src="https://img.shields.io/badge/%F0%9F%93%99%20BOOK%203-Algo%20Trading%20in%20Practice%20(EN%20%26%20EL)-059669?style=for-the-badge" alt="Algo Trading in Practice Book"></a>
-  <a href="https://karidasd.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-karidasd.github.io-00F0FF?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://karidasd.github.io/periodic-table-of-ml/"><img src="https://img.shields.io/badge/%F0%9F%A7%AA%20ML%20Periodic%20Table-Live%20App-10B981?style=for-the-badge" alt="Periodic Table of ML"></a>
-  <a href="https://gold-bloomberg-terminal.onrender.com/"><img src="https://img.shields.io/badge/%E2%9A%A1%20GOLD%20TERMINAL-Live%20App-FF9F1C?style=for-the-badge" alt="Gold Bloomberg Terminal"></a>
-  <a href="https://github.com/karidasd?tab=projects"><img src="https://img.shields.io/badge/%F0%9F%97%BA%EF%B8%8F%20Roadmaps-GitHub%20Projects-8B5CF6?style=for-the-badge" alt="GitHub Projects"></a>
-  <a href="https://www.youtube.com/@DarkAIsLabs"><img src="https://img.shields.io/badge/YouTube-DarkAIs_Labs-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://x.com/darkaislabs"><img src="https://img.shields.io/badge/X-@darkaislabs-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.instagram.com/darkaislabs/"><img src="https://img.shields.io/badge/Instagram-@darkaislabs-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.linkedin.com/in/dimitris-karydas-04638362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://calendly.com/karidasdimitris23"><img src="https://img.shields.io/badge/Calendly-Book%20a%20Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Calendly"></a>
-  <a href="mailto:darkaislabs@gmail.com"><img src="https://img.shields.io/badge/Email-darkaislabs-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=karidasd&label=Profile%20Views&color=0f766e&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://karidasd.github.io/"><img src="https://img.shields.io/badge/Portfolio-karidasd.github.io-00F0FF?style=flat-square" alt="Portfolio"></a>
+  <a href="https://www.youtube.com/@DarkAIsLabs"><img src="https://img.shields.io/badge/YouTube-@DarkAIsLabs-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://x.com/darkaislabs"><img src="https://img.shields.io/badge/X-@darkaislabs-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.instagram.com/darkaislabs/"><img src="https://img.shields.io/badge/Instagram-@darkaislabs-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/dimitris-karydas-04638362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:darkaislabs@gmail.com"><img src="https://img.shields.io/badge/Email-darkaislabs-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
