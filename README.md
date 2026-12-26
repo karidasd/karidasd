@@ -20,9 +20,12 @@
   <a href="https://karidasd.github.io/periodic-table-of-ml/"><img src="https://img.shields.io/badge/%F0%9F%A7%AA%20ML%20Periodic%20Table-Live%20App-10B981?style=for-the-badge" alt="Periodic Table of ML"></a>
   <a href="https://gold-bloomberg-terminal.onrender.com/"><img src="https://img.shields.io/badge/%E2%9A%A1%20GOLD%20TERMINAL-Live%20App-FF9F1C?style=for-the-badge" alt="Gold Bloomberg Terminal"></a>
   <a href="https://github.com/karidasd?tab=projects"><img src="https://img.shields.io/badge/%F0%9F%97%BA%EF%B8%8F%20Roadmaps-GitHub%20Projects-8B5CF6?style=for-the-badge" alt="GitHub Projects"></a>
+  <a href="https://www.youtube.com/@DarkAIsLabs"><img src="https://img.shields.io/badge/YouTube-DarkAIs_Labs-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://x.com/darkaislabs"><img src="https://img.shields.io/badge/X-@darkaislabs-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.instagram.com/darkaislabs/"><img src="https://img.shields.io/badge/Instagram-@darkaislabs-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.linkedin.com/in/dimitris-karydas-04638362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://calendly.com/karidasdimitris23"><img src="https://img.shields.io/badge/Calendly-Book%20a%20Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Calendly"></a>
-  <a href="mailto:karidasdimitris23@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:darkaislabs@gmail.com"><img src="https://img.shields.io/badge/Email-darkaislabs-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=karidasd&label=Profile%20Views&color=0f766e&style=for-the-badge" alt="Profile Views"/>
 </p>
 
